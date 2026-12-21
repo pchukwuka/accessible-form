@@ -1,0 +1,10 @@
+Reflection
+
+1. What is the difference between required validation and pattern validation?
+"required" checks that a field is not left empty. "pattern" checks that what was typed follows a certain format. In my form, the password pattern asks for at least one uppercase letter and one number. Pattern does not check empty fields, so I used both together.
+
+2. Why is ARIA important even though browsers already show validation messages?
+Browser messages usually appear only after something goes wrong. ARIA can give people who use screen readers helpful information before they make a mistake. It works best together with proper HTML, such as labels.
+
+3. How does aria-describedby improve accessibility for screen reader users?
+It connects a field to its instructions. When a user moves to the password field, the screen reader can read the password rules, so they do not have to search the page for them.
