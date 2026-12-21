@@ -7,9 +7,9 @@
   </head>
   <body>
     <main>
-      <h1>Create an Account</h1>
+      <h1 id="formTitle">Create an Account</h1>
 
-      <form>
+      <form role="form" aria-labelledby="formTitle">
         <div>
           <label for="fullName">Full Name</label>
           <input
@@ -43,7 +43,12 @@
             minlength="8"
             pattern="(?=.*[A-Z])(?=.*\d).{8,}"
             title="At least 8 characters, with one uppercase letter and one number"
+            aria-describedby="passwordHelp"
           />
+          <p id="passwordHelp">
+            Password must be at least 8 characters, with one uppercase letter
+            and one number.
+          </p>
         </div>
 
         <div>
